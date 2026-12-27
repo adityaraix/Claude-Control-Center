@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment files (keep the .example files)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build output (code/dist is the compiled server and is kept)
+.next/
+out/
+*.tgz
+
+# Runtime data
+code/data/
+
+# Landing pages: kept local, not part of the repo
+landing-html/
+landing-react/
