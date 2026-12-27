@@ -8,12 +8,13 @@ A local dashboard and background service for watching the Claude Code sessions r
 claude-control-center/
 └── code/               The service: HTTP server, CLI (ccc), hook scripts, dashboard UI
     ├── bin/ccc.mjs     Command-line installer and manager
+    ├── src/            TypeScript sources
     ├── dist/           Compiled server (TypeScript output)
     ├── hooks/          Hook scripts that Claude Code runs and that report to the service
     └── public/         Dashboard (plain HTML, CSS, JavaScript; no build step)
 ```
 
-`code/dist/` is the compiled server. The TypeScript sources (`src/`) are not in this folder, so `npm run build` and `npm run dev` will not work here. Running from `dist/` works as described below.
+`code/src/` holds the TypeScript sources and `code/dist/` the compiled server, so the service runs without a build step. After changing the sources, run `npm run build` (or `npm run typecheck`) in `code/`.
 
 ## Features
 
