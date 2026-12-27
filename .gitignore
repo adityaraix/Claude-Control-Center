@@ -28,3 +28,6 @@ code/data/
 # Landing pages: kept local, not part of the repo
 landing-html/
 landing-react/
+
+# Source maps from local builds
+code/dist/*.map
